@@ -1,43 +1,43 @@
 # Le petit poucet et les 43 ogres
 
-In the Coupe de France, a "petit poucet" (Tom Thumb) is a small club still in the running. Since 1946, 104 clubs from the third tier or below have knocked out 43 top-flight clubs, 172 times in all. Two maps, one for the ogres and one for the Tom Thumbs: pick a club and watch it run, bite and come home. The site is in French.
+En Coupe de France, le petit poucet est le club de troisième division ou moins. L'ogre joue en première division. Depuis 1946, 104 petits poucets ont mordu 43 ogres, 172 fois en tout. Deux cartes, une par camp : on touche un club, il court croquer son ogre et rentre chez lui.
 
-**[Open the site](https://vizconti.github.io/petits-poucets-coupe-de-france/)**
+**[Ouvrir le site](https://vizconti.github.io/petits-poucets-coupe-de-france/)**
 
-An independent project by Vizconti.
+Un projet indépendant de Vizconti.
 
-## What it shows
+## Ce qu'on y voit
 
-- Every upset, 1945-46 to the round of 64 of 2026-27, replayed year by year.
-- Before 1991 the small club won one tie in thirteen. Since 1991, one in five.
-- How far they went: five finals, no cup.
-- What became of them: 16 of the 104 later played in the top flight.
+- Tous les exploits, de 1945-46 aux 32es de finale de 2026-27, à rejouer dans l'ordre.
+- Avant 1991, le petit gagnait un duel sur treize. Depuis, un sur cinq.
+- Jusqu'où ils sont allés : cinq finales, aucune coupe.
+- Ce qu'ils sont devenus : 16 sur 104 ont ensuite joué en première division.
 
 ## Sources
 
-- Results and divisions: French Wikipedia, the 82 season pages of the Coupe de France (CC BY-SA 4.0), read on 29 December 2026. Cross-checked in part with RSSSF and the Ligue de football professionnel.
-- Population: Insee. Boundaries: IGN, simplified.
-- Bite sound: "7 eating crunches" by tito, OpenGameArt (CC0), trimmed. The music box is generated in the browser.
+- Résultats et divisions : Wikipédia en français, les 82 pages d'éditions de la Coupe de France (CC BY-SA 4.0), lues le 29 décembre 2026. Recoupement partiel avec RSSSF et la Ligue de football professionnel.
+- Populations : Insee. Contours : IGN, simplifiés.
+- Bruit de croc : « 7 eating crunches », tito, OpenGameArt (CC0), recoupé. La boîte à musique est fabriquée dans le navigateur.
 
-`data/exploits.csv` lists the 172 matches.
+Le fichier `data/exploits.csv` liste les 172 matchs.
 
-## Limits
+## Limites
 
-- A small club is one in the third tier or below at the time of the match. Second-tier clubs count on neither side.
-- Older matches rest mostly on Wikipedia and were not all checked against a second source.
-- Clubs are drawn close to their town, sometimes nudged aside so that they do not overlap.
-- Population ratios use today's figures and leave out the Paris clubs, since the city is shared by several.
-- Later careers cover the top flight only, not promotions to the second tier.
+- Un petit poucet est un club de niveau 3 ou inférieur l'année du match. Les clubs de deuxième division ne comptent d'aucun côté.
+- Les matchs anciens reposent surtout sur Wikipédia et n'ont pas tous été recoupés avec une seconde source.
+- Chaque club est placé près de sa ville, parfois un peu décalé pour éviter les chevauchements.
+- Les écarts de population utilisent les chiffres d'aujourd'hui et laissent de côté les clubs parisiens, puisque la capitale se partage entre plusieurs clubs.
+- Le devenir des clubs ne suit que la première division, pas les montées en deuxième.
 
-## Licenses
+## Licences
 
-- Text and visualization: CC BY 4.0.
-- Match data, derived from Wikipedia: CC BY-SA 4.0.
-- Barlow and Grenze Gotisch fonts: SIL Open Font License, see `fonts/`.
-- Bite sound: CC0.
+- Texte et visualisation : CC BY 4.0.
+- Données des matchs, tirées de Wikipédia : CC BY-SA 4.0.
+- Polices Barlow et Grenze Gotisch : SIL Open Font License, voir `fonts/`.
+- Bruit de croc : CC0.
 
-## Privacy
+## Vie privée
 
-Visits are counted with GoatCounter, without cookies or personal data.
+Les visites sont comptées avec GoatCounter, sans cookie ni donnée personnelle.
 
-Contact: vizconti@proton.me
+Contact : vizconti@proton.me
