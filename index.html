@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le petit poucet et les 43 ogres : les exploits de la Coupe de France</title>
+<meta name="description" content="104 petits poucets, 43 ogres, 172 morsures : tous les clubs de troisième division ou moins qui ont éliminé un club de l'élite en Coupe de France depuis 1946.">
+<meta name="author" content="Vizconti">
+<meta name="theme-color" content="#16245a">
+<meta property="og:site_name" content="Vizconti">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Le petit poucet et les 43 ogres">
+<meta property="og:description" content="104 petits poucets, 43 ogres, 172 morsures : tous les clubs de troisième division ou moins qui ont éliminé un club de l'élite en Coupe de France depuis 1946.">
+<meta property="og:url" content="https://vizconti.github.io/petits-poucets-coupe-de-france/">
+<meta property="og:image" content="https://vizconti.github.io/petits-poucets-coupe-de-france/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://vizconti.github.io/petits-poucets-coupe-de-france/">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple_touch_icon_180.png">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="mk"></defs><defs>
+<symbol id="hair" overflow="visible"><path d="M30 16L24 -6L40 9L48 -10L56 9L72 -4L70 17Z" style="fill:var(--h,var(--i))"/></symbol>
+<symbol id="og" overflow="visible"><path d="M50 9C73 9 83 24 86 43C97 47 98 62 90 69C87 89 71 96 50 96C29 96 13 89 10 69C2 62 3 47 14 43C17 24 27 9 50 9Z" style="fill:var(--o)"/><g style="fill:var(--w)"><circle cx="37" cy="47" r="8.5"/><circle cx="63" cy="47" r="8.5"/></g><g style="fill:var(--i)"><circle cx="39" cy="45" r="4"/><circle cx="65" cy="45" r="4"/><ellipse cx="50" cy="59" rx="10" ry="7.5" opacity=".28"/><path d="M24 82Q50 64 76 82Q50 92 24 82Z"/></g><path d="M23 40Q36 28 50 38Q64 28 77 40" fill="none" style="stroke:var(--i)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M33 79L36 66L42 76ZM58 76L64 66L67 79Z" style="fill:var(--w)"/></symbol>
+<symbol id="pp" overflow="visible"><g style="fill:var(--p)"><path d="M-24 0V-7Q-22 -12 -19 -12V-26H-5V0ZM24 0V-7Q22 -12 19 -12V-26H5V0Z"/></g><path d="M-13 -60H13L21 -26H-21ZM-12 -58L-29 -47L-25 -41L-10 -50ZM12 -58L28 -70L32 -64L14 -49Z" style="fill:var(--co)"/><circle cy="-71" r="15" fill="#ffd9bf"/><g fill="#2b1810"><circle cx="-5" cy="-73" r="2.2"/><circle cx="6" cy="-73" r="2.2"/><path d="M-7 -67Q1 -57 9 -67Z"/></g><path d="M-17 -77Q-14 -96 8 -108Q17 -112 27 -104Q15 -100 17 -77Q0 -84 -17 -77Z" style="fill:var(--p)"/></symbol></defs></svg>
+<header><div class="in"><svg class="logo" viewBox="-8 -30 126 132" role="img" aria-label="Un petit poucet debout sur la tête mordue d'un ogre"><g mask="url(#bkL)"><use href="#hair"/><use href="#og"/></g><use href="#pp" transform="translate(81 37) scale(.54)"/></svg>
+<div><h1>Le petit poucet et les 43 ogres</h1>
+<p style="font-size:19px">En Coupe de France, le petit poucet est le club de troisième division ou moins. L'ogre joue en première division. Depuis 1946, 104 petits poucets ont mordu 43 ogres, 172 fois en tout.</p>
+<p><button id="son" aria-pressed="false">Mettre le son</button></p>
+<p class="s">par <a href="#apropos">Vizconti</a></p></div></div></header>
+<section style="padding-top:8px" id="cartes"><div class="in"><div class="ctl"><button id="play">Rejouer depuis 1946</button><button id="tous">Tout voir</button><select id="club" aria-label="Choisir un petit poucet"></select><select id="geant" aria-label="Choisir un ogre"></select></div>
+<div class="board" id="board" aria-live="polite"></div>
+<div class="maps" id="maps"><figure><figcaption><h3>Les ogres</h3><span>une morsure par élimination</span></figcaption><svg class="map" id="mo" role="img" aria-label="Carte des clubs de première division éliminés"></svg></figure>
+<figure><figcaption><h3>Les poucets</h3><span>plus il a mordu, plus il est grand</span></figcaption><svg class="map" id="mp" role="img" aria-label="Carte des petits clubs tombeurs de clubs de première division"></svg></figure><svg id="fly" viewBox="-40 -112 80 116" aria-hidden="true"><use href="#pp"/></svg></div><div class="board" id="bl" style="min-height:0"></div></div></section>
+
+<section class="frise"><div class="in"><h2>Depuis 1991, le petit gagne un duel sur cinq</h2>
+<div class="two" style="gap:4px 56px"><div><div>De 1946 à 1990 : un duel gagné sur treize</div><div class="rg" id="r13"></div></div><div><div>Depuis 1991 : un duel gagné sur cinq</div><div class="rg" id="r5"></div></div></div>
+<p>La cassure suit deux changements de règle. En 1990, l'aller-retour disparaît : tout se joue sur un match. En 1991, c'est le terrain neutre : le petit peut recevoir chez lui. La coïncidence ne prouve pas tout, mais les 21 éditions sans exploit datent toutes d'avant 1992.</p>
+<p class="s">Un bloc par exploit ; touchez une année pour la lire. Le record : sept en 1996, dont trois pour Nîmes, finaliste.</p>
+<svg id="fr" role="img" aria-label="Nombre d'exploits par édition, de 1946 à 2027"></svg><div id="frt"></div></div></section>
+
+<section><div class="in"><h2>Cinq finales, aucune coupe</h2>
+<p>Jusqu'où sont allés les clubs de troisième division ou moins, quel que soit l'adversaire battu en route. Chaque nom est rangé au tour où l'aventure s'est arrêtée. Entre 1970 et 1993, aucun n'atteint les quarts.</p><div id="esc"></div></div></section>
+
+<section class="frise"><div class="in"><h2>Un poucet sur six devient ogre</h2>
+<p>Sur les 104 petits clubs qui ont croqué un ogre, 16 ont ensuite joué en première division. Pour 12 d'entre eux, c'était la première fois depuis 1946 ; Montpellier, Nîmes, Reims et le Paris FC, eux, y revenaient. Guingamp a mis deux ans, le Gazélec Ajaccio quarante-huit.</p>
+<div class="key s"><span><b></b>ogre croqué en Coupe</span><span><b class="k2"></b>saison en première division</span></div><svg id="dev" role="img" aria-label="Pour 16 clubs, années des exploits et saisons en première division"></svg>
+<div class="mar" style="margin-top:18px"><h3><b>11</b>ogres déchus</h3><div><div class="s">D'anciens clubs de première division, retombés au moins en troisième. C'est de là, devenus poucets, qu'ils ont mordu un ogre. Ils ne sont pas remontés depuis. L'année est celle de leur dernière saison en première division.</div><div class="noms" id="avant" style="margin-top:6px"></div></div></div>
+<div class="mar"><h3><b>77</b>restés poucets</h3><div class="s">Aucune saison en première division depuis 1946. Les plus récents ont encore le temps.</div></div></div></section>
+
+<section><div class="in"><h2>Andrézieux, 10&nbsp;425 habitants, sort Marseille</h2>
+<p>Les dix plus grands écarts entre la ville du petit et celle du gros. Populations d'aujourd'hui, échelle logarithmique. Les clubs parisiens sont hors classement : la capitale se partage entre plusieurs clubs.</p><div id="gaps"></div></div></section>
+<section class="frise"><div class="in two"><div><h2>Toulouse, ogre le plus mordu</h2><p class="s">Éliminations par un club de troisième division ou moins</p><div class="ogs" id="vic"></div></div>
+<div><h2>Quevilly, huit fois affamé</h2><p class="s">Morsures données par club. Nîmes ou Rouen sont d'anciens clubs professionnels, poucets d'une saison.</p><div id="tom"></div></div></div></section>
+<section><div class="in"><h2>Les 172 matchs</h2><input id="q" type="search" placeholder="Un club, une ville, une année" aria-label="Filtrer les matchs" style="width:100%;max-width:420px;margin:4px 0 10px"><p class="s" id="nb"></p><div id="list"></div><button id="more" style="margin-top:12px">Tout afficher</button></div></section>
+<section class="frise" id="apropos"><div class="in"><h2>Comment c'est compté</h2>
+<p><strong>La règle.</strong> Un club de niveau 3 ou inférieur élimine un club de première division, au score, en prolongation ou aux tirs au but. Les clubs de deuxième division ne comptent ni comme petits ni comme gros. Les coupes de guerre sont exclues.</p>
+<p><strong>La période.</strong> Toutes les éditions, de 1945-46 aux 32es de finale de 2026-27, à partir des 32es, tour où entre l'élite. Une exception : en 1946, Saint-Étienne tombe au tour d'avant, contre Annemasse. L'année est celle de la finale.</p>
+<p><strong>Les niveaux.</strong> Ce sont ceux de la saison du match, avec les échelons de l'époque : le niveau 3 est la division d'honneur en 1946, le championnat amateur ensuite, le National aujourd'hui.</p>
+<p><strong>Un duel sur cinq.</strong> Un duel oppose un club de première division à un club de niveau 3 ou inférieur, à partir des 32es. Matchs rejoués et allers-retours comptent pour un seul duel. Le tour de 1946 joué avant les 32es n'entre pas dans ce calcul.</p>
+<p><strong>Le tour atteint.</strong> Tous les clubs de niveau 3 ou inférieur présents en 8es de finale ou plus loin, même sans avoir battu un club de l'élite. L'édition 2027, en cours, n'y figure pas.</p>
+<p><strong>Ogres et morsures.</strong> Un ogre est un club, une morsure est un match perdu : Toulouse compte pour un ogre et onze morsures. Racing, Stade français et Paris Saint-Germain partagent la même tête sur la carte, à Paris.</p>
+<p><strong>Les écarts.</strong> On compare la commune du petit à celle du gros. Avec Paris, Mutzig contre le Stade français (1966) donnerait 346 et Rodez contre le PSG (2009) 88, mais aucun des deux clubs ne représentait à lui seul 2,1 millions d'habitants. Jura Sud, entente de plusieurs villages, est compté avec les quatre communes qui la forment, soit 7 701 habitants.</p>
+<p><strong>Le devenir.</strong> Les saisons en première division viennent des 32es de finale, où tous les clubs de l'élite entrent en lice. Un club refondé garde son histoire quand Wikipédia lui consacre une seule page. L'AS Brestoise de 1963 n'est pas le Stade brestois. Le Stade saint-germanois, fondu dans le Paris Saint-Germain en 1970, est compté parmi les clubs jamais montés.</p>
+<p><strong>Les lieux.</strong> Chaque club est placé dans sa commune, ou la principale pour les ententes : Jura Sud à Moirans-en-Montagne, Entente SSG à Sannois. El Biar jouait à Alger, hors carte. Saint-Georges-les-Ancizes est placé à Saint-Georges-de-Mons.</p>
+<details><summary>Sources</summary><p>Résultats et divisions : <a href="https://fr.wikipedia.org/wiki/Coupe_de_France_de_football">Wikipédia</a>, les 82 pages d'éditions (licence CC BY-SA 4.0), lues le 29 décembre 2026. Recoupement : <a href="https://rsssf.org/tablesf/francuphistfull.html">RSSSF</a> (Dinant Abbink, Frédéric Pauron et leurs coauteurs) et <a href="https://ligue1.com/fr/articles/l1_article_6206-">Ligue de football professionnel</a> pour les éliminés en 32es de 2017 à 2026. Licence : texte et visualisation CC BY 4.0, données des matchs CC BY-SA 4.0. Bruit de croc : <a href="https://opengameart.org/content/7-eating-crunches">7 eating crunches</a>, tito, OpenGameArt, domaine public (CC0). Populations : Insee, via Etalab. Fond de carte : IGN, via france-geojson. Polices Barlow (licence OFL).</p></details>
+<details open><summary>Qui est Vizconti ?</summary><p>Vizconti est un pseudonyme : <em>viz</em> pour la visualisation, <em>conti</em> pour compter et conter, qui étaient à l'origine un seul mot. Voir, compter, raconter.</p><p>Ce sont des projets indépendants, faits sur mon temps libre, sans publicité ni financement institutionnel. Les données sont publiques, les sources sont citées et la méthode est expliquée.</p><p>Le code, les statistiques et une partie des textes sont produits avec l'aide de l'IA (Claude, d'Anthropic). Les choix éditoriaux et les vérifications sont les miens, les erreurs aussi.</p><p>Une erreur, une question : <a href="mailto:vizconti@proton.me">vizconti@proton.me</a>.</p><p>Ce site compte ses visites avec <a href="https://www.goatcounter.com/">GoatCounter</a>, sans cookie ni donnée personnelle.</p>
+<p>Ce site est gratuit. Si vous voulez aider à couvrir l'hébergement et les outils, vous pouvez <a href="https://liberapay.com/Vizconti">faire un don sur Liberapay</a>.</p></details>
+</div></section>
+<footer style="padding-block:20px"><div class="in" style="display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;align-items:center"><span style="display:flex;gap:10px;align-items:center"><svg width="24" height="24" viewBox="166 172 692 692" aria-hidden="true"><g fill="currentColor"><circle cx="252" cy="255" r="66"/><circle cx="772" cy="255" r="66"/><circle cx="338.7" cy="430" r="66"/><circle cx="685.3" cy="430" r="66"/><circle cx="425.3" cy="605" r="66"/><circle cx="598.7" cy="605" r="66"/></g><circle cx="512" cy="780" r="66" fill="var(--p)"/></svg>Un projet indépendant de Vizconti</span><a href="https://liberapay.com/Vizconti">Soutenir</a></div></footer>
+<div id="bul" hidden></div>
+<script type="module" src="app.js"></script>
+<script data-goatcounter="https://vizconti.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+:root{--bg:#16245a;--bg2:#101b47;--la:#2a3b80;--o:#e5b34c;--i:#0b1233;--w:#fff8e4;--p:#ff5d43;--co:#fff3d6;--t:#fff3d6;--t2:#bcc5ea;--l:#4c5da6;--d:#e5b34c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--t);font:17px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.sc,.big{font-family:"Grenze Gotisch",Georgia,serif}
+h1{font-size:clamp(54px,9.5vw,104px);line-height:.84;margin:0 0 14px;font-weight:800;text-wrap:balance}
+h1::first-letter,h2::first-letter{color:var(--d)}
+h2{font-size:clamp(37px,5.4vw,54px);line-height:.94;margin:0 0 10px;font-weight:800;text-wrap:balance}
+h3{margin:0;font-size:27px;line-height:1;font-weight:700}
+p{margin:0 0 12px;max-width:62ch}a{color:inherit}.s{color:var(--t2);font-size:15.5px}
+section,header,footer{padding:clamp(30px,5vw,60px) max(5vw,16px)}.in{max-width:1120px;margin:auto}
+.frise{background:var(--bg2)}
+button,select,input{font:600 17px Barlow,system-ui,sans-serif;min-height:44px;border-radius:4px;border:1.5px solid var(--l);background:transparent;color:var(--t);padding:4px 14px}
+option{color:#111}button{cursor:pointer}#play{background:var(--d);border-color:var(--d);color:var(--i)}
+:focus-visible{outline:3px solid var(--p);outline-offset:2px}
+#bul{position:fixed;z-index:9;pointer-events:none;background:var(--i);border:1.5px solid var(--d);border-radius:5px;padding:9px 13px 11px;max-width:290px;font-size:15px;line-height:1.4}#bul[hidden]{display:none}#bul b{display:block;font:700 24px/1.05 "Grenze Gotisch",Georgia,serif}#bul span{display:block;color:var(--t2)}
+.n.vu{opacity:1!important}.n.vu>g{filter:drop-shadow(0 0 5px var(--t))}
+header .in{display:grid;gap:10px 48px}header .logo{width:min(270px,64vw);height:auto;display:block}
+@media(min-width:760px){header .in{grid-template-columns:minmax(0,300px) minmax(0,1fr);align-items:center}header .logo{width:300px}}
+.ctl{display:flex;flex-wrap:wrap;gap:8px}.ctl select{flex:1 1 150px;max-width:100%}
+.board{margin:12px 0 8px;min-height:92px}#play{min-width:186px}@media(max-width:759px){.board .sc{font-size:27px}#board{min-height:124px}}.board ul{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:0 24px}.board li{padding:6px 0;border-top:1px solid var(--l);font-size:16px}
+.sc{font-size:32px;line-height:1.05;font-weight:700;margin:1px 0 3px}.sc i{font-style:normal;color:var(--p)}.yr{font-weight:600;color:var(--t2)}
+.maps{position:relative;display:grid;gap:4px 32px}@media(min-width:760px){.maps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.maps figure{margin:0;position:relative}.maps figcaption{position:absolute;left:0;top:0;max-width:34%;z-index:1}.maps figcaption span{display:block;font:500 14.5px/1.3 Barlow,sans-serif;color:var(--t2);margin-top:3px}
+@media(max-width:759px){.maps figure{width:min(100%,max(290px,calc((100svh - 290px)*.535)));margin:auto}.maps figcaption{left:max(-12px,calc((100% - 100vw + 32px)/2))}.maps figcaption span{display:none}.maps h3{white-space:nowrap;font-size:24px}}
+.map{width:100%;height:auto;display:block;touch-action:pan-y;cursor:pointer;overflow:visible}
+.map text,#fr text,#dev text{font-family:Barlow,sans-serif;font-weight:600;fill:var(--t)}.map text{paint-order:stroke;stroke:var(--bg);stroke-width:6px;stroke-linejoin:round;pointer-events:none}
+.map .n{transition:opacity .25s}#fly{position:absolute;left:0;top:0;width:44px;height:52px;pointer-events:none;display:none;overflow:visible;z-index:3}
+@keyframes croc{0%,100%{transform:rotate(0)}25%{transform:rotate(-13deg) scale(.88)}65%{transform:rotate(9deg) scale(1.08)}}.croc{animation:croc .3s;transform-box:fill-box;transform-origin:center}
+#fr{width:100%;display:block;height:164px;touch-action:pan-y;cursor:pointer}#fr text{font-size:13px;fill:var(--t2)}
+#frt{min-height:104px;margin-top:8px}#frt b{color:var(--p)}
+.rg{display:flex;gap:2px;align-items:flex-end;margin:2px 0 14px;max-width:520px}.rg svg{flex:0 1 auto;height:auto}
+.mar{display:grid;gap:8px;padding:16px 0;border-top:1px solid var(--l)}.mar h3 b{font-size:42px;margin-right:9px;color:var(--d)}
+.noms{display:flex;flex-wrap:wrap;gap:4px 18px;font:700 22px/1.25 "Grenze Gotisch",Georgia,serif}.noms span{white-space:nowrap}.noms i{font:400 16px Barlow,sans-serif;color:var(--t2);margin-left:5px}.m8 .noms{font-size:19px}
+.m1 .noms{font-size:38px;gap:2px 24px;color:var(--p)}.m2 .noms{font-size:28px}
+.mar details{border:0;padding:0}@media(min-width:760px){.mar{grid-template-columns:270px minmax(0,1fr);gap:24px}}
+#dev{width:100%;height:auto;display:block}.key{display:flex;flex-wrap:wrap;gap:4px 20px;margin:0 0 8px}.key b{display:inline-block;width:14px;height:14px;margin-right:7px;vertical-align:-1px;border-radius:50%;background:var(--p)}.key b.k2{border-radius:2px;background:var(--o)}
+.gap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:11px 0;border-top:1px solid var(--l)}.gap .n{font-weight:600}.gap .x{font:700 29px/1 "Grenze Gotisch",serif;text-align:right}
+.ax{grid-column:1/-1;position:relative;height:32px;margin:0 16px}.ax u{position:absolute;top:19px;height:0;border-top:3px dotted var(--t2)}.ax svg{position:absolute;top:0;margin-left:-15px}
+.two{display:grid;gap:36px 56px}@media(min-width:820px){.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ogs{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:14px 6px;text-align:center}.ogs svg{display:block;margin:auto}.ogs b{display:block;font:700 20px/1.1 "Grenze Gotisch",serif}
+.bar{display:grid;grid-template-columns:112px minmax(0,1fr);gap:10px;align-items:center;padding:5px 0;font-weight:600}.bar div{display:flex}.bar svg{flex:0 1 32px;height:auto}
+.row{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:2px 12px;padding:9px 0;border-top:1px solid var(--l)}.row span:first-child{font-weight:600;color:var(--t2)}.row em{grid-column:2/-1;font-style:normal;color:var(--t2);font-size:14.5px}
+details{border-top:1px solid var(--l);padding:12px 0}summary{cursor:pointer;font-weight:600;min-height:32px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
